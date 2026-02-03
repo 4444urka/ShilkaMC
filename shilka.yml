@@ -1,0 +1,38 @@
+# ShilkaMC Server Configuration
+# Многопоточный сервер оптимизированный для многоядерных процессоров
+
+network:
+  host: 0.0.0.0
+  port: 25565
+  online-mode: false
+threading:
+  tick-threads: 6
+  chunk-threads: 4
+  entity-threads: 4
+  async-scheduler-threads: 2
+world:
+  view-distance: 10
+  simulation-distance: 8
+  chunk-load-threads: 4
+optimizations:
+  entity-tick: true
+  async-chunk-loading: true
+  entity-activation-range: true
+  activation-ranges:
+    animals: 32
+    monsters: 32
+    misc: 16
+  hoppers:
+    enabled: true
+    transfer-cooldown: 8
+  redstone: true
+anti-lag:
+  max-entity-collisions: 8
+  spawn-limits-enabled: true
+  spawn-limits:
+    monsters: 70
+    animals: 10
+    water-animals: 5
+tick:
+  rate: 20
+  autosave-interval: 6000

@@ -1,0 +1,192 @@
+2026-02-03 21:40:01.348 [main] INFO  org.shilka.server.ShilkaServer - Java: 25.0.2 (Oracle Corporation)
+2026-02-03 21:40:01.349 [main] INFO  org.shilka.server.ShilkaServer - OS: Mac OS X 26.2 (aarch64)
+2026-02-03 21:40:01.349 [main] INFO  org.shilka.server.ShilkaServer - Доступно процессоров: 8
+2026-02-03 21:40:01.349 [main] INFO  org.shilka.server.ShilkaServer - Максимум памяти: 2048 MB
+2026-02-03 21:40:01.349 [main] INFO  org.shilka.server.ShilkaServer - 
+2026-02-03 21:40:01.349 [main] INFO  org.shilka.server.ShilkaServer - ╔════════════════════════════════════════════════════════════╗
+2026-02-03 21:40:01.349 [main] INFO  org.shilka.server.ShilkaServer - ║                                                            ║
+2026-02-03 21:40:01.349 [main] INFO  org.shilka.server.ShilkaServer - ║   ███████╗██╗  ██╗██╗██╗     ██╗  ██╗ █████╗ ███╗   ███╗   ║
+2026-02-03 21:40:01.349 [main] INFO  org.shilka.server.ShilkaServer - ║   ██╔════╝██║  ██║██║██║     ██║ ██╔╝██╔══██╗████╗ ████║   ║
+2026-02-03 21:40:01.349 [main] INFO  org.shilka.server.ShilkaServer - ║   ███████╗███████║██║██║     █████╔╝ ███████║██╔████╔██║   ║
+2026-02-03 21:40:01.350 [main] INFO  org.shilka.server.ShilkaServer - ║   ╚════██║██╔══██║██║██║     ██╔═██╗ ██╔══██║██║╚██╔╝██║   ║
+2026-02-03 21:40:01.350 [main] INFO  org.shilka.server.ShilkaServer - ║   ███████║██║  ██║██║███████╗██║  ██╗██║  ██║██║ ╚═╝ ██║   ║
+2026-02-03 21:40:01.350 [main] INFO  org.shilka.server.ShilkaServer - ║   ╚══════╝╚═╝  ╚═╝╚═╝╚══════╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝     ╚═╝   ║
+2026-02-03 21:40:01.350 [main] INFO  org.shilka.server.ShilkaServer - ║                                                            ║
+2026-02-03 21:40:01.350 [main] INFO  org.shilka.server.ShilkaServer - ║          Многопоточный Minecraft сервер v1.0               ║
+2026-02-03 21:40:01.350 [main] INFO  org.shilka.server.ShilkaServer - ║            Оптимизирован для гибридных CPU                 ║
+2026-02-03 21:40:01.350 [main] INFO  org.shilka.server.ShilkaServer - ║                                                            ║
+2026-02-03 21:40:01.350 [main] INFO  org.shilka.server.ShilkaServer - ╚════════════════════════════════════════════════════════════╝
+2026-02-03 21:40:01.350 [main] INFO  org.shilka.server.ShilkaServer - 
+2026-02-03 21:40:01.350 [main] INFO  org.shilka.server.ShilkaServer - Инициализация ShilkaMC...
+2026-02-03 21:40:01.350 [main] INFO  org.shilka.config.ShilkaConfig - Конфигурация не найдена, создаю файл по умолчанию: shilka.yml
+2026-02-03 21:40:01.370 [main] INFO  org.shilka.config.ShilkaConfig - Конфигурация сохранена в shilka.yml
+2026-02-03 21:40:01.370 [main] INFO  org.shilka.server.ShilkaServer - ╔═══════════════ Конфигурация ═══════════════╗
+2026-02-03 21:40:01.370 [main] INFO  org.shilka.server.ShilkaServer - ║ Сеть: 0.0.0.0:25565 (online=false)
+2026-02-03 21:40:01.370 [main] INFO  org.shilka.server.ShilkaServer - ║ Потоки:
+2026-02-03 21:40:01.370 [main] INFO  org.shilka.server.ShilkaServer - ║   - Тик: 6
+2026-02-03 21:40:01.370 [main] INFO  org.shilka.server.ShilkaServer - ║   - Чанки: 4
+2026-02-03 21:40:01.370 [main] INFO  org.shilka.server.ShilkaServer - ║   - Сущности: 4
+2026-02-03 21:40:01.370 [main] INFO  org.shilka.server.ShilkaServer - ║   - Async: 2
+2026-02-03 21:40:01.370 [main] INFO  org.shilka.server.ShilkaServer - ║ Мир:
+2026-02-03 21:40:01.370 [main] INFO  org.shilka.server.ShilkaServer - ║   - View distance: 10
+2026-02-03 21:40:01.370 [main] INFO  org.shilka.server.ShilkaServer - ║   - Simulation distance: 8
+2026-02-03 21:40:01.370 [main] INFO  org.shilka.server.ShilkaServer - ║ Оптимизации:
+2026-02-03 21:40:01.371 [main] INFO  org.shilka.server.ShilkaServer - ║   - Entity Activation Range: ВКЛ
+2026-02-03 21:40:01.371 [main] INFO  org.shilka.server.ShilkaServer - ║   - Async Chunk Loading: ВКЛ
+2026-02-03 21:40:01.371 [main] INFO  org.shilka.server.ShilkaServer - ║   - Hopper Optimization: ВКЛ
+2026-02-03 21:40:01.371 [main] INFO  org.shilka.server.ShilkaServer - ║   - Redstone Optimization: ВКЛ
+2026-02-03 21:40:01.371 [main] INFO  org.shilka.server.ShilkaServer - ╚═════════════════════════════════════════════╝
+2026-02-03 21:40:01.371 [main] INFO  org.shilka.server.ShilkaServer - Инициализация ThreadPoolManager...
+2026-02-03 21:40:01.371 [main] INFO  org.shilka.thread.ThreadPoolManager - Инициализация ThreadPoolManager для гибридного CPU
+2026-02-03 21:40:01.371 [main] INFO  org.shilka.thread.ThreadPoolManager -   Потоки для тиков: 6
+2026-02-03 21:40:01.371 [main] INFO  org.shilka.thread.ThreadPoolManager -   Потоки для чанков: 4
+2026-02-03 21:40:01.371 [main] INFO  org.shilka.thread.ThreadPoolManager -   Потоки для сущностей: 4
+2026-02-03 21:40:01.371 [main] INFO  org.shilka.thread.ThreadPoolManager -   Асинхронные потоки: 2
+2026-02-03 21:40:01.373 [main] INFO  org.shilka.thread.ThreadPoolManager - ThreadPoolManager инициализирован
+2026-02-03 21:40:01.373 [main] INFO  org.shilka.server.ShilkaServer - Инициализация RegionalTickScheduler...
+2026-02-03 21:40:01.374 [main] INFO  o.s.t.region.RegionalTickScheduler - RegionalTickScheduler создан с 6 потоками
+2026-02-03 21:40:01.374 [main] INFO  org.shilka.server.ShilkaServer - Инициализация EntityTickManager...
+2026-02-03 21:40:01.374 [main] INFO  org.shilka.entity.EntityTickManager - EntityTickManager инициализирован
+2026-02-03 21:40:01.374 [main] INFO  org.shilka.entity.EntityTickManager -   Entity Activation Range: включен
+2026-02-03 21:40:01.374 [main] INFO  org.shilka.entity.EntityTickManager -   Радиусы: monsters=32, animals=32, misc=16, villagers=32
+2026-02-03 21:40:01.374 [main] INFO  org.shilka.server.ShilkaServer - Инициализация ChunkTaskScheduler...
+2026-02-03 21:40:01.377 [main] INFO  org.shilka.chunk.ChunkTaskScheduler - ChunkTaskScheduler создан
+2026-02-03 21:40:01.377 [main] INFO  org.shilka.chunk.ChunkTaskScheduler -   View distance: 10
+2026-02-03 21:40:01.377 [main] INFO  org.shilka.chunk.ChunkTaskScheduler -   Max concurrent loads: 4
+2026-02-03 21:40:01.377 [main] INFO  org.shilka.chunk.ChunkTaskScheduler -   Max concurrent generations: 4
+2026-02-03 21:40:01.377 [main] INFO  org.shilka.server.ShilkaServer - Инициализация PerformanceMonitor...
+2026-02-03 21:40:01.388 [main] INFO  o.shilka.monitor.PerformanceMonitor - PerformanceMonitor инициализирован
+2026-02-03 21:40:01.388 [main] INFO  org.shilka.server.ShilkaServer - Инициализация ShilkaWorldManager...
+2026-02-03 21:40:01.388 [main] INFO  org.shilka.server.ShilkaServer - Инициализация завершена
+2026-02-03 21:40:01.388 [main] INFO  org.shilka.server.ShilkaServer - Запуск ShilkaMC сервера...
+2026-02-03 21:40:01.389 [main] INFO  org.shilka.server.ShilkaServer - Инициализация Minestom...
+2026-02-03 21:40:01.986 [main] INFO  org.shilka.server.ShilkaServer - Сервер работает в оффлайн режиме
+2026-02-03 21:40:01.987 [main] INFO  org.shilka.server.ShilkaServer - Создание основного мира...
+2026-02-03 21:40:02.013 [main] INFO  org.shilka.server.ShilkaServer - Регистрация обработчиков событий...
+2026-02-03 21:40:02.016 [main] INFO  org.shilka.server.ShilkaServer - Запуск подсистем многопоточности...
+2026-02-03 21:40:02.016 [main] INFO  org.shilka.entity.EntityTickManager - EntityTickManager event handlers registered
+2026-02-03 21:40:02.018 [main] INFO  org.shilka.chunk.ChunkTaskScheduler - ChunkTaskScheduler запущен
+2026-02-03 21:40:02.018 [main] INFO  o.s.t.region.RegionalTickScheduler - Запуск RegionalTickScheduler...
+2026-02-03 21:40:02.019 [main] INFO  o.s.t.region.RegionalTickScheduler - RegionalTickScheduler запущен
+2026-02-03 21:40:02.019 [main] INFO  o.shilka.tick.ThreadedTickScheduler - Запуск многопоточного планировщика с 6 потоками
+2026-02-03 21:40:02.019 [main] INFO  o.shilka.monitor.PerformanceMonitor - PerformanceMonitor запущен
+2026-02-03 21:40:02.019 [main] INFO  org.shilka.world.ShilkaWorldManager - Инициализация менеджера миров...
+2026-02-03 21:40:02.019 [main] INFO  org.shilka.world.ShilkaWorldManager - Предзагрузка чанков вокруг спавна (радиус: 4)
+2026-02-03 21:40:02.020 [main] INFO  org.shilka.world.ShilkaWorldManager - Менеджер миров инициализирован. Загружено миров: 1
+2026-02-03 21:40:02.021 [main] INFO  org.shilka.server.ShilkaServer - Запуск сетевого сервера на 0.0.0.0:25565...
+2026-02-03 21:40:02.022 [main] INFO  n.minestom.server.ServerProcessImpl - Starting Minestom (2026.01.08-1.21.11) server.
+2026-02-03 21:40:02.023 [main] INFO  n.minestom.server.ServerProcessImpl - Running in offline mode. Beware that this is not secure and players can impersonate each other.
+2026-02-03 21:40:02.111 [ShilkaMC-ChunkLoader] INFO  org.shilka.world.ShilkaWorldManager - Загружено чанков: 10/81
+2026-02-03 21:40:02.117 [ShilkaMC-ChunkLoader] INFO  org.shilka.world.ShilkaWorldManager - Загружено чанков: 20/81
+2026-02-03 21:40:02.122 [ShilkaMC-ChunkLoader] INFO  org.shilka.world.ShilkaWorldManager - Загружено чанков: 30/81
+2026-02-03 21:40:02.126 [ShilkaMC-ChunkLoader] INFO  org.shilka.world.ShilkaWorldManager - Загружено чанков: 40/81
+2026-02-03 21:40:02.132 [ShilkaMC-ChunkLoader] INFO  org.shilka.world.ShilkaWorldManager - Загружено чанков: 50/81
+2026-02-03 21:40:02.136 [ShilkaMC-ChunkLoader] INFO  org.shilka.world.ShilkaWorldManager - Загружено чанков: 60/81
+2026-02-03 21:40:02.141 [ShilkaMC-ChunkLoader] INFO  org.shilka.world.ShilkaWorldManager - Загружено чанков: 70/81
+2026-02-03 21:40:02.145 [ShilkaMC-ChunkLoader] INFO  org.shilka.world.ShilkaWorldManager - Загружено чанков: 80/81
+2026-02-03 21:40:02.145 [ShilkaMC-ChunkLoader] INFO  org.shilka.world.ShilkaWorldManager - Загружено чанков: 81/81
+2026-02-03 21:40:03.425 [ShilkaMC-Scheduled-1] WARN  o.shilka.monitor.PerformanceMonitor - [Performance] Частые GC: 7 за последнюю секунду
+2026-02-03 21:40:49.724 [main] INFO  org.shilka.server.ShilkaServer - Java: 25.0.2 (Oracle Corporation)
+2026-02-03 21:40:49.725 [main] INFO  org.shilka.server.ShilkaServer - OS: Mac OS X 26.2 (aarch64)
+2026-02-03 21:40:49.725 [main] INFO  org.shilka.server.ShilkaServer - Доступно процессоров: 8
+2026-02-03 21:40:49.725 [main] INFO  org.shilka.server.ShilkaServer - Максимум памяти: 2048 MB
+2026-02-03 21:40:49.725 [main] INFO  org.shilka.server.ShilkaServer - 
+2026-02-03 21:40:49.725 [main] INFO  org.shilka.server.ShilkaServer - ╔════════════════════════════════════════════════════════════╗
+2026-02-03 21:40:49.725 [main] INFO  org.shilka.server.ShilkaServer - ║                                                            ║
+2026-02-03 21:40:49.725 [main] INFO  org.shilka.server.ShilkaServer - ║   ███████╗██╗  ██╗██╗██╗     ██╗  ██╗ █████╗ ███╗   ███╗   ║
+2026-02-03 21:40:49.725 [main] INFO  org.shilka.server.ShilkaServer - ║   ██╔════╝██║  ██║██║██║     ██║ ██╔╝██╔══██╗████╗ ████║   ║
+2026-02-03 21:40:49.725 [main] INFO  org.shilka.server.ShilkaServer - ║   ███████╗███████║██║██║     █████╔╝ ███████║██╔████╔██║   ║
+2026-02-03 21:40:49.725 [main] INFO  org.shilka.server.ShilkaServer - ║   ╚════██║██╔══██║██║██║     ██╔═██╗ ██╔══██║██║╚██╔╝██║   ║
+2026-02-03 21:40:49.725 [main] INFO  org.shilka.server.ShilkaServer - ║   ███████║██║  ██║██║███████╗██║  ██╗██║  ██║██║ ╚═╝ ██║   ║
+2026-02-03 21:40:49.725 [main] INFO  org.shilka.server.ShilkaServer - ║   ╚══════╝╚═╝  ╚═╝╚═╝╚══════╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝     ╚═╝   ║
+2026-02-03 21:40:49.725 [main] INFO  org.shilka.server.ShilkaServer - ║                                                            ║
+2026-02-03 21:40:49.725 [main] INFO  org.shilka.server.ShilkaServer - ║          Многопоточный Minecraft сервер v1.0               ║
+2026-02-03 21:40:49.726 [main] INFO  org.shilka.server.ShilkaServer - ║            Оптимизирован для гибридных CPU                 ║
+2026-02-03 21:40:49.726 [main] INFO  org.shilka.server.ShilkaServer - ║                                                            ║
+2026-02-03 21:40:49.726 [main] INFO  org.shilka.server.ShilkaServer - ╚════════════════════════════════════════════════════════════╝
+2026-02-03 21:40:49.726 [main] INFO  org.shilka.server.ShilkaServer - 
+2026-02-03 21:40:49.726 [main] INFO  org.shilka.server.ShilkaServer - Инициализация ShilkaMC...
+2026-02-03 21:40:49.750 [main] INFO  org.shilka.config.ShilkaConfig - Конфигурация загружена из shilka.yml
+2026-02-03 21:40:49.750 [main] INFO  org.shilka.server.ShilkaServer - ╔═══════════════ Конфигурация ═══════════════╗
+2026-02-03 21:40:49.750 [main] INFO  org.shilka.server.ShilkaServer - ║ Сеть: 0.0.0.0:25565 (online=false)
+2026-02-03 21:40:49.750 [main] INFO  org.shilka.server.ShilkaServer - ║ Потоки:
+2026-02-03 21:40:49.750 [main] INFO  org.shilka.server.ShilkaServer - ║   - Тик: 6
+2026-02-03 21:40:49.750 [main] INFO  org.shilka.server.ShilkaServer - ║   - Чанки: 4
+2026-02-03 21:40:49.750 [main] INFO  org.shilka.server.ShilkaServer - ║   - Сущности: 4
+2026-02-03 21:40:49.751 [main] INFO  org.shilka.server.ShilkaServer - ║   - Async: 2
+2026-02-03 21:40:49.751 [main] INFO  org.shilka.server.ShilkaServer - ║ Мир:
+2026-02-03 21:40:49.751 [main] INFO  org.shilka.server.ShilkaServer - ║   - View distance: 10
+2026-02-03 21:40:49.751 [main] INFO  org.shilka.server.ShilkaServer - ║   - Simulation distance: 8
+2026-02-03 21:40:49.751 [main] INFO  org.shilka.server.ShilkaServer - ║ Оптимизации:
+2026-02-03 21:40:49.751 [main] INFO  org.shilka.server.ShilkaServer - ║   - Entity Activation Range: ВКЛ
+2026-02-03 21:40:49.751 [main] INFO  org.shilka.server.ShilkaServer - ║   - Async Chunk Loading: ВКЛ
+2026-02-03 21:40:49.751 [main] INFO  org.shilka.server.ShilkaServer - ║   - Hopper Optimization: ВКЛ
+2026-02-03 21:40:49.751 [main] INFO  org.shilka.server.ShilkaServer - ║   - Redstone Optimization: ВКЛ
+2026-02-03 21:40:49.751 [main] INFO  org.shilka.server.ShilkaServer - ╚═════════════════════════════════════════════╝
+2026-02-03 21:40:49.751 [main] INFO  org.shilka.server.ShilkaServer - Инициализация ThreadPoolManager...
+2026-02-03 21:40:49.751 [main] INFO  org.shilka.thread.ThreadPoolManager - Инициализация ThreadPoolManager для гибридного CPU
+2026-02-03 21:40:49.751 [main] INFO  org.shilka.thread.ThreadPoolManager -   Потоки для тиков: 6
+2026-02-03 21:40:49.751 [main] INFO  org.shilka.thread.ThreadPoolManager -   Потоки для чанков: 4
+2026-02-03 21:40:49.751 [main] INFO  org.shilka.thread.ThreadPoolManager -   Потоки для сущностей: 4
+2026-02-03 21:40:49.751 [main] INFO  org.shilka.thread.ThreadPoolManager -   Асинхронные потоки: 2
+2026-02-03 21:40:49.753 [main] INFO  org.shilka.thread.ThreadPoolManager - ThreadPoolManager инициализирован
+2026-02-03 21:40:49.754 [main] INFO  org.shilka.server.ShilkaServer - Инициализация RegionalTickScheduler...
+2026-02-03 21:40:49.754 [main] INFO  o.s.t.region.RegionalTickScheduler - RegionalTickScheduler создан с 6 потоками
+2026-02-03 21:40:49.754 [main] INFO  org.shilka.server.ShilkaServer - Инициализация EntityTickManager...
+2026-02-03 21:40:49.755 [main] INFO  org.shilka.entity.EntityTickManager - EntityTickManager инициализирован
+2026-02-03 21:40:49.755 [main] INFO  org.shilka.entity.EntityTickManager -   Entity Activation Range: включен
+2026-02-03 21:40:49.755 [main] INFO  org.shilka.entity.EntityTickManager -   Радиусы: monsters=32, animals=32, misc=16, villagers=32
+2026-02-03 21:40:49.755 [main] INFO  org.shilka.server.ShilkaServer - Инициализация ChunkTaskScheduler...
+2026-02-03 21:40:49.757 [main] INFO  org.shilka.chunk.ChunkTaskScheduler - ChunkTaskScheduler создан
+2026-02-03 21:40:49.758 [main] INFO  org.shilka.chunk.ChunkTaskScheduler -   View distance: 10
+2026-02-03 21:40:49.758 [main] INFO  org.shilka.chunk.ChunkTaskScheduler -   Max concurrent loads: 4
+2026-02-03 21:40:49.758 [main] INFO  org.shilka.chunk.ChunkTaskScheduler -   Max concurrent generations: 4
+2026-02-03 21:40:49.758 [main] INFO  org.shilka.server.ShilkaServer - Инициализация PerformanceMonitor...
+2026-02-03 21:40:49.768 [main] INFO  o.shilka.monitor.PerformanceMonitor - PerformanceMonitor инициализирован
+2026-02-03 21:40:49.768 [main] INFO  org.shilka.server.ShilkaServer - Инициализация ShilkaWorldManager...
+2026-02-03 21:40:49.769 [main] INFO  org.shilka.server.ShilkaServer - Инициализация завершена
+2026-02-03 21:40:49.769 [main] INFO  org.shilka.server.ShilkaServer - Запуск ShilkaMC сервера...
+2026-02-03 21:40:49.769 [main] INFO  org.shilka.server.ShilkaServer - Инициализация Minestom...
+2026-02-03 21:40:50.374 [main] INFO  org.shilka.server.ShilkaServer - Сервер работает в оффлайн режиме
+2026-02-03 21:40:50.374 [main] INFO  org.shilka.server.ShilkaServer - Создание основного мира...
+2026-02-03 21:40:50.403 [main] INFO  org.shilka.server.ShilkaServer - Регистрация обработчиков событий...
+2026-02-03 21:40:50.404 [main] INFO  org.shilka.server.ShilkaServer - Запуск подсистем многопоточности...
+2026-02-03 21:40:50.405 [main] INFO  org.shilka.entity.EntityTickManager - EntityTickManager event handlers registered
+2026-02-03 21:40:50.406 [main] INFO  org.shilka.chunk.ChunkTaskScheduler - ChunkTaskScheduler запущен
+2026-02-03 21:40:50.406 [main] INFO  o.s.t.region.RegionalTickScheduler - Запуск RegionalTickScheduler...
+2026-02-03 21:40:50.407 [main] INFO  o.s.t.region.RegionalTickScheduler - RegionalTickScheduler запущен
+2026-02-03 21:40:50.407 [main] INFO  o.shilka.tick.ThreadedTickScheduler - Запуск многопоточного планировщика с 6 потоками
+2026-02-03 21:40:50.407 [main] INFO  o.shilka.monitor.PerformanceMonitor - PerformanceMonitor запущен
+2026-02-03 21:40:50.407 [main] INFO  org.shilka.world.ShilkaWorldManager - Инициализация менеджера миров...
+2026-02-03 21:40:50.407 [main] INFO  org.shilka.world.ShilkaWorldManager - Предзагрузка чанков вокруг спавна (радиус: 4)
+2026-02-03 21:40:50.408 [main] INFO  org.shilka.world.ShilkaWorldManager - Менеджер миров инициализирован. Загружено миров: 1
+2026-02-03 21:40:50.408 [main] INFO  org.shilka.server.ShilkaServer - Запуск сетевого сервера на 0.0.0.0:25565...
+2026-02-03 21:40:50.409 [main] INFO  n.minestom.server.ServerProcessImpl - Starting Minestom (2026.01.08-1.21.11) server.
+2026-02-03 21:40:50.410 [main] INFO  n.minestom.server.ServerProcessImpl - Running in offline mode. Beware that this is not secure and players can impersonate each other.
+2026-02-03 21:40:50.417 [main] INFO  n.minestom.server.ServerProcessImpl - Minestom server started successfully.
+2026-02-03 21:40:50.418 [main] INFO  org.shilka.server.ShilkaServer - 
+2026-02-03 21:40:50.418 [main] INFO  org.shilka.server.ShilkaServer - ╔════════════════════════════════════════════════════════════╗
+2026-02-03 21:40:50.418 [main] INFO  org.shilka.server.ShilkaServer - ║                                                            ║
+2026-02-03 21:40:50.419 [main] INFO  org.shilka.server.ShilkaServer - ║              ShilkaMC успешно запущен!                     ║
+2026-02-03 21:40:50.419 [main] INFO  org.shilka.server.ShilkaServer - ║                                                            ║
+2026-02-03 21:40:50.419 [main] INFO  org.shilka.server.ShilkaServer - ║  Адрес: 0.0.0.0             :25565                  ║
+2026-02-03 21:40:50.419 [main] INFO  org.shilka.server.ShilkaServer - ║                                                            ║
+2026-02-03 21:40:50.419 [main] INFO  org.shilka.server.ShilkaServer - ║  Потоки:                                                   ║
+2026-02-03 21:40:50.419 [main] INFO  org.shilka.server.ShilkaServer - ║    • Региональный тикинг: 6                        ║ потоков
+2026-02-03 21:40:50.419 [main] INFO  org.shilka.server.ShilkaServer - ║    • Загрузка чанков: 4                           ║ потоков
+2026-02-03 21:40:50.419 [main] INFO  org.shilka.server.ShilkaServer - ║    • Обработка сущностей: 4                      ║ потоков
+2026-02-03 21:40:50.419 [main] INFO  org.shilka.server.ShilkaServer - ║                                                            ║
+2026-02-03 21:40:50.419 [main] INFO  org.shilka.server.ShilkaServer - ║  Используйте /tps для проверки производительности          ║
+2026-02-03 21:40:50.419 [main] INFO  org.shilka.server.ShilkaServer - ║                                                            ║
+2026-02-03 21:40:50.419 [main] INFO  org.shilka.server.ShilkaServer - ╚════════════════════════════════════════════════════════════╝
+2026-02-03 21:40:50.419 [main] INFO  org.shilka.server.ShilkaServer - 
+2026-02-03 21:40:50.466 [ShilkaMC-ChunkLoader] INFO  org.shilka.world.ShilkaWorldManager - Загружено чанков: 10/81
+2026-02-03 21:40:50.471 [ShilkaMC-ChunkLoader] INFO  org.shilka.world.ShilkaWorldManager - Загружено чанков: 20/81
+2026-02-03 21:40:50.476 [ShilkaMC-ChunkLoader] INFO  org.shilka.world.ShilkaWorldManager - Загружено чанков: 30/81
+2026-02-03 21:40:50.480 [ShilkaMC-ChunkLoader] INFO  org.shilka.world.ShilkaWorldManager - Загружено чанков: 40/81
+2026-02-03 21:40:50.483 [ShilkaMC-ChunkLoader] INFO  org.shilka.world.ShilkaWorldManager - Загружено чанков: 50/81
+2026-02-03 21:40:50.487 [ShilkaMC-ChunkLoader] INFO  org.shilka.world.ShilkaWorldManager - Загружено чанков: 60/81
+2026-02-03 21:40:50.488 [ShilkaMC-ChunkLoader] INFO  org.shilka.world.ShilkaWorldManager - Загружено чанков: 70/81
+2026-02-03 21:40:50.488 [ShilkaMC-ChunkLoader] INFO  org.shilka.world.ShilkaWorldManager - Загружено чанков: 80/81
+2026-02-03 21:40:50.488 [ShilkaMC-ChunkLoader] INFO  org.shilka.world.ShilkaWorldManager - Загружено чанков: 81/81
+2026-02-03 21:40:51.409 [ShilkaMC-Scheduled-2] WARN  o.shilka.monitor.PerformanceMonitor - [Performance] Частые GC: 7 за последнюю секунду
